@@ -22,17 +22,18 @@
 - pedirle resumenes a Lucho
 
 ### Introducción a Diseño Lógico (IDL) --> 
-- A GIO NO LE GUSTA.
 - hacer circuitos lógicos,
 - estilo CAC / FAC.
-- prácticas no tan necesarias y difíciles / larga
+- promocionable (min 6)
+- prácticas no tan necesarias y difíciles / larga --> no hacer 
 - no se puede elegir profe
 - Rocio es mala 
 - TP entregables A PATO NO LE IMPORTE JUSTIFICACION.
-- entregable con coloquio
-- parcial igual todos los años, te queda esa nota. final igual q parcial.
-- hacer parciales nuevos -  pedir a Lucho
+- entregable con coloquio --> sube la nota 
 - laboratorio importantes - tipo electrónica
+- parcial igual todos los años, te queda esa nota. final igual q parcial.
+- un solo parcial integrador --> 3 fechas
+- hacer parciales nuevos -  pedir a Lucho
 
 ### Probabilidades y Estadística --> 
 - fácil,
@@ -69,10 +70,14 @@
 - profes copados 
 - la gente abandona
 - martes y jueves de 2 a 5
+- 2 parcialitos --> el 1er parcial vale 1/3 y el 2do 2/3 --> si los aprobás con un prmedio raro no vas al integrador
+- <img width="521" height="65" alt="image" src="https://github.com/user-attachments/assets/851ea4a9-fedd-489e-b423-ed4b7504b638" />
+- 1 PARCIAL INTEGRADOR --> tiene 1 recu
 
 ### Redes de Datos 1 (RD1) -->
 - esta PATO piola,
 - fácil,
+- es la tranqui del semestre 
 - ir a teorías
 <img width="381" height="56" alt="image" src="https://github.com/user-attachments/assets/87ab2420-885e-4bec-be0c-4be408dfb9c9" />
 <img width="618" height="26" alt="image" src="https://github.com/user-attachments/assets/9b79d69f-e3e1-4056-9b5d-afb5fb2852a4" />
