@@ -71,8 +71,10 @@
 - la gente abandona
 - martes y jueves de 2 a 5
 - 2 parcialitos --> el 1er parcial vale 1/3 y el 2do 2/3 --> si los aprobás con un prmedio raro no vas al integrador
-- <img width="521" height="65" alt="image" src="https://github.com/user-attachments/assets/851ea4a9-fedd-489e-b423-ed4b7504b638" />
+- <img width="521" height="65" alt="image" src="https://github.com/user-attachments/assets/851ea4a9-fedd-489e-b423-ed4b7504b638" /> <br>
 - 1 PARCIAL INTEGRADOR --> tiene 1 recu
+- <img width="535" height="61" alt="image" src="https://github.com/user-attachments/assets/dc5f339d-64c9-48dc-87e7-933a35c6039d" />
+
 
 ### Redes de Datos 1 (RD1) -->
 - esta PATO piola,
