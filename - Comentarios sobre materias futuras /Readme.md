@@ -60,7 +60,7 @@
 ### Introducción al Procesamiento de Señales (IPS) --> 
 - la práctica es re cualquiera. pocos ejercicios pero largos 
 - MATERIA MAS DIFICIL
-<img width="471" height="64" alt="image" src="https://github.com/user-attachments/assets/eeac37b4-fdbb-4c5a-9dfa-03eefbf59a25" />
+<img width="471" height="64" alt="image" src="https://github.com/user-attachments/assets/eeac37b4-fdbb-4c5a-9dfa-03eefbf59a25" /> <br>
 - trauma, miedo
 - acá si hay q ir al día
 - prioridad
