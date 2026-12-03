@@ -14,6 +14,11 @@ MÓDULO 1 --> punto 1 obligatorio (60% bien) <br>
 MÓDULO 2 --> puntos 2, 3, 4 obligatorios (60% bien) <br>
 sin los obligatorios aprobados no se puede promocionar, sí aprobar la cursada. <br>
 
+## Libro y mas Info: 
+https://sedici.unlp.edu.ar/handle/10915/149055 <br>
+classroom G4: v7sdi7fq <br>
+
+---
 ### Comentarios de personas que ya hicieron la materia:
 - En la pag de cátedras hay parciales resueltos y finales
 - Todo super bien informado en la cátedra
@@ -25,11 +30,6 @@ sin los obligatorios aprobados no se puede promocionar, sí aprobar la cursada. 
 - memorizar MUCHOS teoremas, textos de teoremas 
 - me dijeon q los que corrigen ESTÁN LOCOS POR LAS JUSTIFICACIONES, full guitarra 🎸🎸 y a escribir teoremas.
 - En la clase explican tanta teoría, generalmente porque por los paros y feriados siempre se atrasan con los temas, que no queda mucho tiempo de consulta, o ya estas muerto para cuando llega la consulta
-
-
-# Libro y mas Info: 
-https://sedici.unlp.edu.ar/handle/10915/149055 <br>
-classroom G4: v7sdi7fq <br>
 
 # FECHAS ❀ 2do cuatri 2026 ❀
 <img width="550" height="211" alt="image" src="https://github.com/user-attachments/assets/eb563cca-9c93-42e6-83e4-58bb53475d1f" />
