@@ -14,6 +14,8 @@ MÓDULO 1 --> punto 1 obligatorio (60% bien) <br>
 MÓDULO 2 --> puntos 2, 3, 4 obligatorios (60% bien) <br>
 sin los obligatorios aprobados no se puede promocionar, sí aprobar la cursada. <br>
 
+Clave para ver los parciales M1 --> Usuario: F1306, Clave: clave#2026.2
+
 ## Libro y mas Info: 
 https://sedici.unlp.edu.ar/handle/10915/149055 <br>
 classroom G4: v7sdi7fq <br>
