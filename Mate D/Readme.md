@@ -6,8 +6,13 @@
 > [!WARNING]
 > Justificaciones escritas extensas <br>
 > no sabés quien te corrige, jefe de cátedra, la jtp y los profes de distintas comisiones random. <br>
-> EL PUNTO 4 (del M1) VALE 4 PUNTOS! wtf
+> EL PUNTO 4 del M1 VALE 4 PUNTOS! wtf
 
+## CURSADA
+2 módulos, parcial se aprueba con 4, promoción con promedio 6 (promedio 5,5 se redondea para arriba) <br>
+MÓDULO 1 --> punto 1 obligatorio (60% bien) <br>
+MÓDULO 2 --> puntos 2, 3, 4 obligatorios (60% bien) <br>
+sin los obligatorios aprobados no se puede promocionar, sí aprobar la cursada. <br>
 
 ### Comentarios de personas que ya hicieron la materia:
 - En la pag de cátedras hay parciales resueltos y finales
