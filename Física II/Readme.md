@@ -8,8 +8,12 @@
 - G28 (2025): vkiw6dh
 - G26 (2026) : 66xk2vrp / n5b32rrf
 
-
-
+OPINIÓN PERSONAL DE LA MATERIA: (sabiendo que probablemente elegí al profesor más fácil para cursarla) 
+- Los temas son muyy entendibles lógicamente
+- En las clases si no repasas antes muy probablemente te pierdas en algunas cosas o no entiendas, pero es mas que nada por la info de relleno
+- A mi me resultó mas facil el módulo 2 que el módulo 1 (cuando estén las notas veo si se respeta esto con la cant de aprobados, o es gusto personal)
+- Yo casi ni hice ejercicios de la práctoca, así q haciendo parciales se hace (no es tanto como en matemática que hay que practicar mucho para agarrarle la mano)
+- Es mucho de aprenderte la fórmula, un poco de la justificación y vas (mejor si entendés a profundidad, pero no siempre se llega)
 
 <details>
   <summary><h2> Videos Explicativos (yo no los ví, vos no los vas a ver, nadie los verá) </h2></summary>
