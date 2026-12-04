@@ -8,7 +8,7 @@
 - G28 (2025): vkiw6dh
 - G26 (2026) : 66xk2vrp / n5b32rrf
 
-OPINIÓN PERSONAL DE LA MATERIA: (sabiendo que probablemente elegí al profesor más fácil para cursarla) 
+##OPINIÓN PERSONAL DE LA MATERIA: (sabiendo que probablemente elegí al profesor más fácil para cursarla) 
 - Los temas son muyy entendibles lógicamente
 - En las clases si no repasas antes muy probablemente te pierdas en algunas cosas o no entiendas, pero es mas que nada por la info de relleno
 - A mi me resultó mas facil el módulo 2 que el módulo 1 (cuando estén las notas veo si se respeta esto con la cant de aprobados, o es gusto personal)
