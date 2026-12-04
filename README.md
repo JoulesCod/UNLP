@@ -303,7 +303,7 @@ Si encontrás un error o querés agregar material, podés abrir un issue o envia
 | ------- | -------------- | ----------------------------------------- | -- |-------------- | --------------- |
 | 1er Año | ✅ Completado   | ![](https://progress-bar.xyz/100/?title=) | = | ![](https://progress-bar.xyz/100/?title=) | ![](https://progress-bar.xyz/100/?title=) |
 | 2do Año |  📍Cursando | ![](https://progress-bar.xyz/82/?title=)  | = | ![](https://progress-bar.xyz/100/?title=) | ![](https://progress-bar.xyz/65/?title=) |
-| 3er Año | - | ![](https://progress-bar.xyz/0/?title=)  | = |  ![](https://progress-bar.xyz/0/?title=) |  ![](https://progress-bar.xyz/0/?title=) |
+| 3er Año | Por cursar... | ![](https://progress-bar.xyz/0/?title=)  | = |  ![](https://progress-bar.xyz/0/?title=) |  ![](https://progress-bar.xyz/0/?title=) |
 | 4to Año | - | ![](https://progress-bar.xyz/0/?title=)  | = |  ![](https://progress-bar.xyz/0/?title=) |  ![](https://progress-bar.xyz/0/?title=) |
 | 5to Año | - | ![](https://progress-bar.xyz/0/?title=)  | = |  ![](https://progress-bar.xyz/0/?title=) |  ![](https://progress-bar.xyz/0/?title=) |
 </p>
