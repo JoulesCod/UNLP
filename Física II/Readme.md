@@ -53,7 +53,7 @@ Materias Correlativas: Matemática B, Física I <br>
 
 ## OPINIONES COMISIÓN
 - Leonela explica super bien (es la de rulos), muy buena onda
-- Los ingenieros explican medio pesado y hay veces que se van por las ramas, yo por lo menos si no habia leído antes el tema no entandía nada de la clase
+- Los ingenieros explican medio pesado y ~hay veces que~ SIEMPRE se van por las ramas, yo por lo menos si no habia leído antes el tema no entandía nada de la clase
 - Como esta comisión esta solo durante el segundo cuatri, si recursas vas a tener que anotarte con otro profesor (no vas a recursar)
 - Realimente no va a poner en el parcial ningun ejercicio que no haya ya aparecido en algúna clase o material que hayan enviado
 - CREO Q ES LA COMISIÓN CON PARCIALES MÁS FÁCILES Y QUE MAS PARECIDOS SON ENTRE SÍ
