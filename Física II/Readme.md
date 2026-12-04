@@ -57,10 +57,12 @@ Materias Correlativas: Matemática B, Física I <br>
 - Como esta comisión esta solo durante el segundo cuatri, si recursas vas a tener que anotarte con otro profesor (no vas a recursar)
 - Realimente no va a poner en el parcial ningun ejercicio que no haya ya aparecido en algúna clase o material que hayan enviado
 - CREO Q ES LA COMISIÓN CON PARCIALES MÁS FÁCILES Y QUE MAS PARECIDOS SON ENTRE SÍ
-- Todos super buena gente, a Palacio se le nota la pasión y cuanto mas se entusiasma mas por las ramas se va
-- Si preguntas medio que te da pistas de que puede aparecer en el parcial
+- Todos super buena gente, a Palacio se le nota la pasión y cuanto mas se entusiasma mas por las ramas se va... (le gusta q le digas que ves sus videos)
+- Si preguntás, medio que te da pistas de que puede aparecer en el parcial
 - Algún ejercicio que va a aparecer similar en el parcial lo resuelve en la clase anterior
-- Intentar aprobar en la 1er fecha que realmente es fácil, no toma nada que no haya tirado una pista antes 
+- Intentar aprobar en la 1er fecha que realmente es fácil, no toma nada que no haya tirado una pista antes
+- La comisión te mantiene SUPER informado, subiendo material y cronogramas de cómo va a seguir la cosa
+- 3 laboratórios (el 3ero sin informe), 4 autoevaluaciones --> 2026 (no se cambiará, es algo medio flexible)
 
 # OTRAS COMISIONES 
 - G26 - Damián Bellante: adhiere a paros docentes, da alguna clase virtual
