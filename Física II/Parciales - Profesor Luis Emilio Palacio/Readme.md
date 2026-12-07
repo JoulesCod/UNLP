@@ -1,8 +1,4 @@
-Grupo de Palacio en el 2026: G22 <br>
-Grupo de Palacio en el 2025: G23 <br>
-Grupo de Palacio en el 2024: G23 <br>
-Grupo de Palacio en el 2022: G23 <br>
-
+Email: luis.palacio@ing.unlp.edu.ar
 
 <details>
   <summary><b> distinguir parciales de Palacio </b></summary>
@@ -19,3 +15,8 @@ Grupo de Palacio en el 2022: G23 <br>
 </details>
 
 Para practicar mas, hacer los ejercicios que los profes mandan resueltos de las prácticas
+
+Grupo de Palacio en el 2026: G22 <br>
+Grupo de Palacio en el 2025: G23 <br>
+Grupo de Palacio en el 2024: G23 <br>
+Grupo de Palacio en el 2022: G23 <br>
