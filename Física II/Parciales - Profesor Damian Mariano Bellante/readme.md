@@ -11,7 +11,7 @@ email: damian.bellante@ing.unlp.edu.ar
 
 Grupo de Bellante <br>
 1s 2025: + <br>
-2s 2025: + <br>
+2s 2025: G27 <br>
 <br>
 1s 2026: + <br>
 2s 2026: + <br>
