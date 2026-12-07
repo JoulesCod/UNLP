@@ -1,4 +1,4 @@
-email: damian.bellante@ing.unlp.edu.ar
+email: vranea@inifta.unlp.edu.ar
 <br>
 <details>
   <summary><b> distinguir parciales de Ranea </b></summary>
