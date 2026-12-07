@@ -5,7 +5,7 @@ email: damian.bellante@ing.unlp.edu.ar
   <ul>
 +++
 <br> <br>
-+++
+<img width="582" height="33" alt="image" src="https://github.com/user-attachments/assets/a34e8c22-86bb-4535-9651-b52ba421e7a2" />
   </ul>
 </details>
 
