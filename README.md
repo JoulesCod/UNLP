@@ -1,6 +1,18 @@
 # UNLP
 won't upload all the activities I make, but you can find exams and summaries in the most organized possible way <br>
 
+# Material de estudio UNLP
+Repositorio con resúmenes, parciales, finales, ejercicios y material de estudio para carreras de Informática e Ingeniería en Computación de la Universidad Nacional de La Plata (UNLP).
+
+## Contribuciones
+Si encontrás un error o querés agregar material, podés abrir un issue o enviar un pull request.
+
+> Tener en cuenta que mucho del material está hecho por mi (u otros alumnos) y puede tener errores  <br>
+> Y los comentarios son opiniones propias basados en mi experiencia durante las cursadas <3
+
+<!-- ===================================================================================================================================================================== -->
+<!-- ===================================================================================================================================================================== -->
+
 ## SI GITHUB ANDA MAL:
 <details>
   <summary><b> y aparece algo así </b></summary>
@@ -253,17 +265,6 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
 <!-- ===================================================================================================================================================================== -->
 <!-- ===================================================================================================================================================================== -->
 
-# Material de estudio UNLP
-Repositorio con resúmenes, parciales, finales, ejercicios y material de estudio para carreras de Informática e Ingeniería en Computación de la Universidad Nacional de La Plata (UNLP).
-
-## Contribuciones
-Si encontrás un error o querés agregar material, podés abrir un issue o enviar un pull request.
-
-> Tener en cuenta que mucho del material está hecho por mi (u otros alumnos) y puede tener errores  <br>
-> Y los comentarios son opiniones propias basados en mi experiencia durante las cursadas <3
-
-<!-- ===================================================================================================================================================================== -->
-<!-- ===================================================================================================================================================================== -->
 ---
 
 # IA
