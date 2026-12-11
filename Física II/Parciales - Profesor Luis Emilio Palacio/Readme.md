@@ -22,7 +22,7 @@ Grupo de Palacio en el 2024: G23 <br>
 Grupo de Palacio en el 2022: G23 <br>
 
 
-##OTRAS IDEAS QUE SE ME OCURREN QUE PUEDEN TOMAR (diferente a lo que ya tomaron)
+## OTRAS IDEAS QUE SE ME OCURREN QUE PUEDEN TOMAR EN EL M2 (diferente a lo que ya tomaron)
 - El el punto 1 puede q sea RL
 - El punto 2 puede mezclar con lentes 
 - El punto 3 puede ser paralelo en vez de en serie (por lo tanto en vez de tener todos la misma corriente, ahora todas tienen el mismo potencial)
