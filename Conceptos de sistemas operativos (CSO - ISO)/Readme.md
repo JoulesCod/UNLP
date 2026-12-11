@@ -62,6 +62,6 @@ PROMOCIÓN
 - 1er examen de promo (se da junto al 1er parcial) --> nota min: 6 --> recu junto al recu del 1er parcial
 - 2do examen de promo (se da junto al 2do parcial) --> nota min: 6
 - Promedio entre parciales de Promo: 7 CLAVADO (6.5 no promociona)
-- <img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/a77451ab-c201-4afc-81b9-b30d0c4e6394" /> <br>
 - NO HAY FLOTANTE DE PROMOCIÓN 
+<img width="500" height="100" alt="image" src="https://github.com/user-attachments/assets/a77451ab-c201-4afc-81b9-b30d0c4e6394" /> <br>
 
