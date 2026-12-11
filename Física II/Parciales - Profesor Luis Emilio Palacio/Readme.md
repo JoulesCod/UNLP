@@ -20,3 +20,10 @@ Grupo de Palacio en el 2026: G22 <br>
 Grupo de Palacio en el 2025: G23 <br>
 Grupo de Palacio en el 2024: G23 <br>
 Grupo de Palacio en el 2022: G23 <br>
+
+
+##OTRAS IDEAS QUE SE ME OCURREN QUE PUEDEN TOMAR (diferente a lo que ya tomaron)
+- El el punto 1 puede q sea RL
+- El punto 2 puede mezclar con lentes 
+- El punto 3 puede ser paralelo en vez de en serie (por lo tanto en vez de tener todos la misma corriente, ahora todas tienen el mismo potencial)
+- Punto 5.I ver como es el cado de virtual y el caso de real (y cómo queda dibujada cada una)
