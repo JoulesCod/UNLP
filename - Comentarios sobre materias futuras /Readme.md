@@ -1,7 +1,7 @@
 ### Información de contacto (IC): https://ic.info.unlp.edu.ar/informacion-de-contacto/
 
 # Comentarios materias 
-> (Comentarios que me dieron personas que ya cursaron estas materias (los comentarios de materias que ya cursé están es sus carpetas))
+> (Comentarios que me dieron personas que ya cursaron estas materias (los comentarios de materias que ya cursé o estoy cursando están es sus carpetas))
 
 <h1 align="center"> ✦ · ───────── · 3er Año · ───────── · ✦ </h1> 
 
