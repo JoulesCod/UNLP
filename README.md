@@ -30,7 +30,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
 
 ## MATERIAS POR AÑO 
 (también podés buscar por mi página web: https://joulescod.github.io/UNLP-Ingenieria-en-Computacion-Web/)
-<h3 align="center"> ✦ · ───────── · 1er Año (2024) · ───────── · ✦ </h3> 
+<h3 align="center"> ✦ · ───────── · 1er Año · ───────── · ✦ </h3> 
 
 <table align="center">
   <tr>
@@ -111,7 +111,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
   </tr>
 </table>
 
-<h3 align="center"> ✦ · ───────── · 2do Año (2026) · ───────── · ✦ </h3>
+<h3 align="center"> ✦ · ───────── · 2do Año · ───────── · ✦ </h3>
  
 <table align="center">
   <tr>
@@ -121,7 +121,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
           <img src="https://img.shields.io/badge/Progra_III-3E9B8A?style=for-the-badge" />
         </a>
       </h1>
-        <p> Programación III: <br> (1er semestre) </p>
+        <p> Programación III: (1er semestre) </p>
         <img src="https://img.shields.io/badge/Language-Java-3E9B8A?style=flat-square&logo=Java" />
     </td>
     <td align="center" width="25%" valign="top">
@@ -130,7 +130,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
           <img src="https://img.shields.io/badge/Mate_C-3E9B8A?style=for-the-badge" />
         </a>
       </h1>
-        <p> Matemática C: <br> (1er semestre) <br> </p>
+        <p> Matemática C: (1er semestre) </p>
     </td>
     <td align="center" width="25%" valign="top">
       <h1> 🖨️
@@ -138,7 +138,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
           <img src="https://img.shields.io/badge/ACIC--CAC-3E9B8A?style=for-the-badge" />
         </a>
       </h1>
-        <p> Arquitectura de Computadoras: <br> (1er semestre) </p>
+        <p> Arquitectura de Computadoras: (1er semestre) </p>
         <img src="https://img.shields.io/badge/Language-Assembly-3E9B8A?style=flat-square&logo=Assembly" />
     </td>
     <td align="center" width="25%" valign="top">
@@ -147,7 +147,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
           <img src="https://img.shields.io/badge/Taller_I-3E9B8A?style=for-the-badge" />
         </a>
       </h1>
-        <p> Taller de Lenguajes I: <br> (1er semestre) </p>
+        <p> Taller de Lenguajes I: (1er semestre) </p>
         <img src="https://img.shields.io/badge/Language-C-3E9B8A?style=flat-square&logo=C" />
     </td>
   
@@ -158,7 +158,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
           <img src="https://img.shields.io/badge/Taller_II-3E9B8A?style=for-the-badge" />
         </a>
       </h1>
-        <p> Taller de Lenguajes II:<br>(2do semestre) </p>
+        <p> Taller de Lenguajes II: (2do semestre) </p>
         <img src="https://img.shields.io/badge/Language-Java-3E9B8A?style=flat-square&logo=Java" />
     </td>
     <td align="center" width="25%" valign="top">
@@ -167,7 +167,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
           <img src="https://img.shields.io/badge/Mate_D-3E9B8A?style=for-the-badge" />
         </a>
       </h1>
-        <p> Matemática D: <br> (2do semestre) <br> </p>
+        <p> Matemática D: (2do semestre) </p>
     </td>
     <td align="center" width="25%" valign="top">
       <h1> 🐧
@@ -175,7 +175,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
         <img src="https://img.shields.io/badge/CSO-3E9B8A?style=for-the-badge" />
       </a>
       </h1>
-        <p> Conceptos de Sistemas Operativos: <br> (2do semestre)</p>
+        <p> Conceptos de Sistemas Operativos: (2do semestre) </p>
         <img src="https://img.shields.io/badge/Language-Bash-3E9B8A?style=flat-square&logo=Bash" />
     </td>
     <td align="center" width="25%" valign="top"> 
@@ -184,12 +184,12 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
           <img src="https://img.shields.io/badge/Física_II-3E9B8A?style=for-the-badge" />
         </a>
       </h1>
-        <p> Física II: <br> (2do semestre) <br> </p>
+        <p> Física II: (2do semestre) </p>
     </td>
   </tr>
 </table>
 
-<h3 align="center"> ✦ · ───────── · 3er Año (2027) · ───────── · ✦ </h3>
+<h3 align="center"> ✦ · ───────── · 3er Año · ───────── · ✦ </h3>
  
 <table align="center">
   <tr>
