@@ -1,0 +1,14 @@
+
+### COMENTARIOS DE ALUMNOS QUE YA LA CUURSARON
+- Profe (Pablo) de teoría exigente, soberbia
+- La 1er clase va a decir "Olvídense de TODO lo que vieron en física 2"
+- si le haces una pregunta de la clase anterior, te escupe en la cara 
+- IR LOS JUEVES A LA MAÑANA CON PABLO.
+- ir a las prácticas.
+- seguir bien la clase,
+- CARPETA EN PAPEL, puede que la pidan MUY COMPLETA 
+- estudiar la práctica, adicionales y parciales viejos (todo)
+- Parcial 2hs, 3 puntos, 40% bien, hay que justificar con mucha teoría, hay que saber mucho.
+- 3 fechas 1er modulo, 3 fechas 2do modulo. --> la 3ra fecha (flotante) del 1er módulo coincide con la 1era fecha del 2do módulo
+- justificar mucho
+- pedirle resumenes a Lucho
