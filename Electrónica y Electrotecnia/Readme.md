@@ -1,3 +1,9 @@
+> [IMPORTANT]
+> Profesór único para ingeiería en computación: Pablo Morcelle del Valle (Comisión 2)
+> email Pablo: pablo.morcelle@ing.unlp.edu.ar
+> Plataforma: moodle
+> Cátedras: https://www1.ing.unlp.edu.ar/catedras/E0282/
+
 
 ### COMENTARIOS DE ALUMNOS QUE YA LA CUURSARON
 - Profe (Pablo) de teoría exigente, soberbia
