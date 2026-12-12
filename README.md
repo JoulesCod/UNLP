@@ -194,32 +194,32 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
 <table align="center">
   <tr>
     <td align="center" width="25%" valign="top">
-      <h1> ❔❔❔
-        <a href="link">
+      <h1> 🪾
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Conceptos%20de%20Bases%20de%20Datos%20(CBD)">
           <img src="https://img.shields.io/badge/CBD-3E9B8A?style=for-the-badge" />
         </a>
       </h1>
         <p> Conceptos de Bases de Datos: <br> (1er semestre) </p>
     </td>
     <td align="center" width="25%" valign="top">
-      <h1>❔❔❔
-        <a href="link">
+      <h1> 📉
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Probabilidades%20y%20Estad%C3%ADstica%20(Proba)">
           <img src="https://img.shields.io/badge/Proba-3E9B8A?style=for-the-badge" />
         </a>
       </h1>
-        <p> Probabilidad y Estadística: <br> (1er semestre) <br> </p>
+        <p> Probabilidades y Estadística: <br> (1er semestre) <br> </p>
     </td>
     <td align="center" width="25%" valign="top">
-      <h1> ❔❔❔
-        <a href="link">
+      <h1> 📁
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Introducci%C3%B3n%20al%20Dise%C3%B1o%20L%C3%B3gico%20(IDL)">
           <img src="https://img.shields.io/badge/IDL-3E9B8A?style=for-the-badge" />
         </a>
       </h1>
         <p> Introducción a Diseño Lógico: <br> (1er semestre) </p>
     </td>
     <td align="center" width="25%" valign="top">
-      <h1> ❔❔❔
-        <a href="link">
+      <h1> 💣
+        <a href="https://github.com/JoulesCod/UNLP/tree/main/Electr%C3%B3nica%20y%20Electrotecnia">
           <img src="https://img.shields.io/badge/Electro-3E9B8A?style=for-the-badge" />
         </a>
       </h1>
