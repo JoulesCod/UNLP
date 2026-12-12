@@ -30,7 +30,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
 
 ## MATERIAS POR AÑO 
 (también podés buscar por mi página web: https://joulescod.github.io/UNLP-Ingenieria-en-Computacion-Web/)
-<h3 align="center"> ✦ · ───────── · 1er Año · ───────── · ✦ </h3> 
+<h3 align="center"> ✦ · ───────── · 1er Año (2024) · ───────── · ✦ </h3> 
 
 <table align="center">
   <tr>
@@ -111,7 +111,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
   </tr>
 </table>
 
-<h3 align="center"> ✦ · ───────── · 2do Año · ───────── · ✦ </h3>
+<h3 align="center"> ✦ · ───────── · 2do Año (2026) · ───────── · ✦ </h3>
  
 <table align="center">
   <tr>
@@ -189,7 +189,7 @@ mi recomendación es esperar... lo mas probable es que la página este andando m
   </tr>
 </table>
 
-<h3 align="center"> ✦ · ───────── · 3er Año (para el año q viene) · ───────── · ✦ </h3>
+<h3 align="center"> ✦ · ───────── · 3er Año (2027) · ───────── · ✦ </h3>
  
 <table align="center">
   <tr>
