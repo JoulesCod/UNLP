@@ -1,5 +1,6 @@
 > [!IMPORTANT]
 > pag cátedras: http://www.ing.unlp.edu.ar/catedras/F0305/
+> Materias Correlativas: Matemática B, Física I <br>
 
 ### Classrooms de física 2
 - G20: atsusm4e
@@ -49,7 +50,7 @@ Clases: Miércoles y Viernes - Horario: 12 a 16 hs. Aula CB7+8 <br>
 - desaprobado: 0-39 pts.  <br>
 
 Se promedia notas de parciales, ambas deben ser > 40 pts <br>
-Materias Correlativas: Matemática B, Física I <br>
+<img width="704" height="416" alt="image" src="https://github.com/user-attachments/assets/c190aff1-8b50-4690-a47e-1e5f639dde45" />
 
 ## OPINIONES COMISIÓN
 - Leonela explica super bien (es la de rulos), muy buena onda
