@@ -5,7 +5,7 @@
 > Cátedras: https://www1.ing.unlp.edu.ar/catedras/E0282/ <br>
 
 
-### COMENTARIOS DE ALUMNOS QUE YA LA CUURSARON
+### COMENTARIOS DE ALUMNOS QUE YA LA CURSARON
 - Profe (Pablo) de teoría exigente, soberbia
 - La 1er clase va a decir "Olvídense de TODO lo que vieron en física 2"
 - si le haces una pregunta de la clase anterior, te escupe en la cara 
