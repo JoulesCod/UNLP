@@ -52,7 +52,8 @@ Clases: Miércoles y Viernes - Horario: 12 a 16 hs. Aula CB7+8 <br>
 Se promedia notas de parciales, ambas deben ser > 40 pts <br>
 
 - 3 laboratorios OBLIGATORIOS para aprobar la materia (el 2 y 3 van medio unidos, el 3ro sin informe, solo entregamos una hoja con unas cuentas, en el momento)
-- SI HICISTE 3 DE 4 AUTOEVALUACIONES Y EL PROMEDIO DA 50 (mínimo (70+70+60+0)/4 = 50) PROMOCIONAS AUTOMÁTICAMENTE LA MATERIA CON 6 (obio tambien aprobaste TODOS os lab)
+- HACER 3 DE 4 AUTOEVALUACIONES con promedio mínimo (70+70+60+0)/4 = 50 PARA PROMOCIONAR LA MATERIA CON 6 (obvio tambien aprobaste TODOS os lab)
+- 115pts = promedio 5,75
 <img width="704" height="416" alt="image" src="https://github.com/user-attachments/assets/c190aff1-8b50-4690-a47e-1e5f639dde45" />
 
 ## OPINIONES COMISIÓN
