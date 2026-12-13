@@ -40,7 +40,7 @@ comisión q elegí:
   -  Lic. Leonela Novarino
   -  Lic. Iara Pintos <br>
   
-Clases: Miércoles y Viernes - Horario: 12 a 16 hs. Aula CB7+8 <br>
+Clases: Miércoles y Viernes - Horario: 12 a 16 hs. Aula CB7+8 (Creo q este grupo es solo del 2do semestre) <br>
 
 ## Condiciones de Cursada y Aprobación:
 - 2 exámenes parciales (1 recuperación c/u + 1 Exámen “Flotante”) --> cada punto del parcial vale 20pts, estn hechos para resolver cada uno en 30min (yo me cronometré y para alguno tardé 40)
