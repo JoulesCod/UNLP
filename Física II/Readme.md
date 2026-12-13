@@ -50,6 +50,8 @@ Clases: Miércoles y Viernes - Horario: 12 a 16 hs. Aula CB7+8 <br>
 - desaprobado: 0-39 pts.  <br>
 
 Se promedia notas de parciales, ambas deben ser > 40 pts <br>
+
+- 3 laboratorios OBLIGATORIOS para pasar la materia (el 2 y 3 van medio unidos, del 3ro no se hace un archivo par entregar)
 <img width="704" height="416" alt="image" src="https://github.com/user-attachments/assets/c190aff1-8b50-4690-a47e-1e5f639dde45" />
 
 ## OPINIONES COMISIÓN
