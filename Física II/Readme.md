@@ -43,7 +43,7 @@ comisión q elegí:
 Clases: Miércoles y Viernes - Horario: 12 a 16 hs. Aula CB7+8 <br>
 
 ## Condiciones de Cursada y Aprobación:
-- 2 exámenes parciales (1 recuperación c/u + 1 Exámen “Flotante”)
+- 2 exámenes parciales (1 recuperación c/u + 1 Exámen “Flotante”) --> cada punto del parcial vale 20pts, estn hechos para resolver cada uno en 30min (yo me cronometré y para alguno tardé 40)
   - calificación: 0-100 pts. (significa en el redondeo final de 0 a 10)
 - promoción: 60-100 pts.
 - aprobado (TP, rinde examen Final): 40-59 pts.
@@ -51,25 +51,28 @@ Clases: Miércoles y Viernes - Horario: 12 a 16 hs. Aula CB7+8 <br>
 
 Se promedia notas de parciales, ambas deben ser > 40 pts <br>
 
-- 3 laboratorios OBLIGATORIOS para pasar la materia (el 2 y 3 van medio unidos, del 3ro no se hace un archivo par entregar)
+- 3 laboratorios OBLIGATORIOS para aprobar la materia (el 2 y 3 van medio unidos, el 3ro sin informe, solo entregamos una hoja con unas cuentas, en el momento)
+- SI HICISTE 3 DE 4 AUTOEVALUACIONES Y EL PROMEDIO DA 50 (mínimo (70+70+60+0)/4 = 50) PROMOCIONAS AUTOMÁTICAMENTE LA MATERIA CON 6 (obio tambien aprobaste TODOS os lab)
 <img width="704" height="416" alt="image" src="https://github.com/user-attachments/assets/c190aff1-8b50-4690-a47e-1e5f639dde45" />
 
 ## OPINIONES COMISIÓN
-- Leonela explica super bien (es la de rulos), muy buena onda
-- Los ingenieros explican medio pesado y ~hay veces que~ SIEMPRE se van por las ramas, yo por lo menos si no habia leído antes el tema no entandía nada de la clase
-- Como esta comisión esta solo durante el segundo cuatri, si recursas vas a tener que anotarte con otro profesor (no vas a recursar)
-- Realimente no va a poner en el parcial ningun ejercicio que no haya ya aparecido en algúna clase o material que hayan enviado
-- CREO Q ES LA COMISIÓN CON PARCIALES MÁS FÁCILES Y QUE MAS PARECIDOS SON ENTRE SÍ
-- Todos super buena gente, a Palacio se le nota la pasión y cuanto mas se entusiasma mas por las ramas se va... (le gusta q le digas que ves sus videos)
-- Si preguntás, medio que te da pistas de que puede aparecer en el parcial
-- Algún ejercicio que va a aparecer similar en el parcial lo resuelve en la clase anterior
-- Intentar aprobar en la 1er fecha que realmente es fácil, no toma nada que no haya tirado una pista antes
-- La comisión te mantiene SUPER informado, subiendo material y cronogramas de cómo va a seguir la cosa
-- 3 laboratórios (el 3ero sin informe), 4 autoevaluaciones --> 2026 (no se cambiará, es algo medio flexible)
+🐲 CREO Q ES LA COMISIÓN CON PARCIALES MÁS FÁCILES Y QUE MAS PARECIDOS SON ENTRE SÍ <br>
+🐲 Realimente no va a poner en el parcial ningun ejercicio que no haya ya aparecido en algúna clase o material que hayan enviado <br>
+🐲 Algún ejercicio que va a aparecer similar en el parcial lo resuelve en la clase anterior <br>
+🐲 Si preguntás, medio que te da pistas de que puede aparecer en el parcial <br>
+
+🐲 La comisión te mantiene SUPER informado, subiendo material y cronogramas de cómo va a seguir la cosa, ademas son SUPER claros con cómo califican todo <br>
+🐲 Leonela explica super bien (es la de rulos), muy buena onda <br>
+🐲 Todos super buena gente, a Palacio se le nota la pasión y cuanto mas se entusiasma mas por las ramas se va... (le gusta q le digas que ves sus videos) <br>
+
+🚩 Los ingenieros explican medio pesado y ~hay veces que~ SIEMPRE se van por las ramas, yo por lo menos si no habia leído antes el tema no entandía nada de la clase <br>
+🚩 Como esta comisión esta solo durante el segundo cuatri, si recursas vas a tener que anotarte con otro profesor (no vas a recursar) <br>
+
+- 3 laboratórios OBLIGATORIOS (el 3ero sin informe), 4 autoevaluaciones --> 2026 (no se si cambiará, es algo medio flexible) 
 
 # OTRAS COMISIONES 
 - G26 - Damián Bellante: adhiere a paros docentes, da alguna clase virtual
-- G21 - Dirani: nota mínima 6 en cada punto para promocionar (o aprobar... tengo que preguntar)
+- G21 - Dirani: nota mínima 6 en cada punto para promocionar (o aprobar... tengo que preguntar), hace parcialitos 
 <br>
 fijarse que hay comisiones que piden 6 en cada punto o que para promocionar es 6 minimo en cada parcial
 
