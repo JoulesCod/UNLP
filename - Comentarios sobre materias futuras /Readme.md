@@ -96,7 +96,10 @@ Con ambos hay que armar un startup y exponerlo
 > ### Activivdades de Formación Complementaria 3 
 
 ## 2do cuatri 
-> ### Taller de Proyecto 2
+### Taller de Proyecto 2
+- Si la cusas sin haber cursado antes Taller de Proyecto 1, te ponen en una LISTA NEGRA. Son mas estrictos y malos
+- Si las cursas en simultáneo te ponen en una lista gris...
+
 > ### Introducción a la Programacíon Cuántica
 > ### Electiva Humanística:
 > ### Activivdades de Formación Complementaria 4
