@@ -17,7 +17,7 @@
 - Es mucho de aprenderte la fórmula, un poco de la justificación y vas (mejor si entendés a profundidad, pero no siempre se llega)
 
 <details>
-  <summary><h2> Videos Explicativos (yo no los ví, vos no los vas a ver, nadie los verá) </h2></summary>
+  <summary><h2> Videos Explicativos </h2> <h4> (yo no los ví, vos no los vas a ver, nadie los verá) </h4> </summary>
   <ul>
 -- De un profe particular de física que explica copado (ingeniero de la UNLP): https://www.focusce.com.ar/materias/fisica <br> <br>
 -- Mosquera-Taylor <br>
