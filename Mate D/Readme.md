@@ -47,10 +47,10 @@ classroom G4: v7sdi7fq <br>
 PA: Cintia Perrone: cintia.perrone@ing.unlp.edu.ar <br>
 | comentarios de gente que ya la cursó | MI EXPERIENCIA | 
 | ------------------------------------ | -------------- |
-|.... 🐉 Excelente predisposición | NO ESTOY DE ACUERDO <br> se te ríe de tus errores |
-|.... 🐉 profe buena, explica claro y con colores | no tiene ganas de explicar, siempre se atrasa |
-|.... 🐉 Muy buena onda <br> | NO (al principio parace que si) |
-|.... 🚩 Toma lista (pero no por asistencia obligatoria) <br> |       |
+|.... 🐉 Excelente predisposición | MAS O MENOS <br> se te ríe de tus errores, es divertida, pero no siempre da gracia... |
+|.... 🐉 profe buena, explica claro y con colores | no me copo a mí tanto cómo explica y suele atrasarse con los temas, igual todos los profes se atrasan|
+|.... 🐉 Muy buena onda <br> | al principio parace que si, pero tiene un lado malvado |
+|.... 🚩 Toma lista (pero no por asistencia obligatoria) <br> | la lista es mas que nada para después perdonar algún punto obligatorio, o subir un poco la nota |
 
 JTP: Sergio Rodríguez Ruíz ---- AD: Francisco Plaza ---- AA: Avril Denegri <br>
 .... 🚩 A MI NO ME GUSTÓ LA COMISIÓN, el único bueno es el ayudante Fran.  <br>
