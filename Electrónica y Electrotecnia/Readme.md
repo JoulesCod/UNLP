@@ -3,6 +3,7 @@
 > email Pablo: pablo.morcelle@ing.unlp.edu.ar <br>
 > Plataforma: moodle <br>
 > Cátedras: https://www1.ing.unlp.edu.ar/catedras/E0282/ <br>
+> parciales 2hr
 
 
 ### COMENTARIOS DE ALUMNOS QUE YA LA CURSARON
