@@ -44,6 +44,7 @@
 - 3 parcialitos, que solo dan un punto al trabajo final, se filtraron los parciales son los mismos hace 3 años -  pedir a Mate
 - 1 proyecto individual
 - otro grupal que se defiende con coloquio
+- TP 9 y TP 10, tardan como 20 días en entregar la nota
 
 ### Ingeniería de Sofware (ing S) -->
 - medio complicada.
