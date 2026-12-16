@@ -11,7 +11,7 @@ Si encontrás un error o querés agregar material, podés abrir un issue o envia
 > Y los comentarios son opiniones propias basados en mi experiencia durante las cursadas <3
 
 > [!IMPORTANT]
-> Facultad de Informática UNLP: difusion@info.unlp.edu.ar - secretaria.academica@info.unlp.edu.ar
+> Facultad de Informática UNLP: difusion@info.unlp.edu.ar - secretaria.academica@info.unlp.edu.ar <br>
 > Facultad de Ingeniería UNLP: 
 <!-- ===================================================================================================================================================================== -->
 <!-- ===================================================================================================================================================================== -->
