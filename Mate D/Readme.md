@@ -14,9 +14,9 @@ MÓDULO 1 --> punto 1 obligatorio (60% bien) <br>
 MÓDULO 2 --> puntos 2, 3, 4 obligatorios (60% bien) <br>
 sin los obligatorios aprobados no se puede promocionar, sí aprobar la cursada. <br>
 > [!IMPORTANT]
-> un pajarito me dijo que si fuiste a un 60% de las clases y el ejercicio no es un asco (lo q hiciste) te perdonan un punto obligatorio <br>
+> Un pajarito me dijo que si fuiste a un 60% de las clases y el ejercicio no es un asco (lo q hiciste) te perdonan un punto obligatorio (creo q si es el último que te queda del módulo) <br>
 > Hay chance de rendir obligatorios de distíntos módulos en el flotante (hablar con el/la profe) <br>
-> promedio 5,5 sube a 6, promedio 5,49 queda en 5 <br>
+> Promedio 5,5 sube a 6, promedio 5,49 queda en 5 <br>
 
 Clave para ver los parciales M1 --> Usuario: F1306, Clave: clave#2026.2
 
@@ -32,9 +32,9 @@ classroom G4: v7sdi7fq <br>
 - los temas son bastante mecánicos (yo no concuerdo)
 
 ### My comments
-- dicen que suben la nota a Cátedras antes de la muestra del parcial... no lo hacen (no lo hicieron para el M1, si para el M2)
-- memorizar MUCHOS teoremas, textos de teoremas 
-- me dijeon q los que corrigen ESTÁN LOCOS POR LAS JUSTIFICACIONES, full guitarra 🎸🎸 y a escribir teoremas.
+- Dicen que suben la nota a Cátedras antes de la muestra del parcial... no lo hacen (no lo hicieron para el M1, si para el M2)
+- Memorizar MUCHOS teoremas, textos de teoremas 
+- Me dijeon q los que corrigen ESTÁN LOCOS POR LAS JUSTIFICACIONES, full guitarra 🎸🎸 y a escribir teoremas.
 - En la clase explican tanta teoría, generalmente porque por los paros y feriados siempre se atrasan con los temas, que no queda mucho tiempo de consulta, o ya estas muerto para cuando llega la consulta
 
 # FECHAS ❀ 2do cuatri 2026 ❀
