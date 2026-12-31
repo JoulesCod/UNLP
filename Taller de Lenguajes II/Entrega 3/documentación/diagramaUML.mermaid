@@ -1,0 +1,210 @@
+classDiagram
+        class UsuarioConsumidor {
+            -int id
+            -String nombreUsuario
+            -String nombre
+            -String apellido
+            -String email
+            -String contrasena
+            -LocalDate fechaInicioCuenta
+            -Plan plan
+            -Biblioteca biblioteca
+            -List~Reproduccion~ historial
+            +crearPlaylist(String nombre) Playlist
+            +agregarAPlaylist(Playlist p, Contenido c) void
+            +marcarMeGusta(Contenido c) void
+            +getPlan() Plan
+            +setPlan(Plan plan) void
+            +reproducirContenido(Contenido c) void
+            +registrarEscucha(Contenido c) void
+            +getId() int
+            +setId(int id) void
+            +getNombreUsuario() String
+            +getNombre() String
+            +getApellido() String
+            +getEmail() String
+        }
+
+        class UsuarioCreador {
+            -List~Contenido~ contenidosPublicados
+            +publicarContenido(Contenido c) void
+            +obtenerEstadisticas() String
+            +getReproduccionesTotales() int
+            +getContenidoMasEscuchado() Contenido
+            +getCantidadMeGustaTotales() int
+            +getRecaudacionTotal() double
+        }
+
+        class Contenido {
+            <<abstract>>
+            -int id
+            -String nombre
+            -int duracionEnSegundos
+            -Genero genero
+            -UsuarioCreador creador
+            -LocalDate fechaLanzamiento
+            -int cantReproducciones
+            -int cantMeGusta
+            -int reproduccionesMujeres
+            -int reproduccionesHombres
+            -double recaudadoTotal
+            -String rutaAudio
+            +reproducirContenido()* String
+            +getTipo()* String
+            +incrementarReproducciones() void
+            +incrementarMeGusta() void
+            +decrementarMeGusta() void
+            +getGeneroPredominaOyentes() String
+            +getArtista() UsuarioCreador
+            +getRutaAudio() String
+            +setRutaAudio(String rutaAudio) void
+        }
+
+        class Cancion {
+            -String letra
+            -boolean esSingle
+            -String invitado
+            +reproducirContenido() String
+            +getTipo() String
+        }
+
+        class EpisodioPodcast {
+            -String resumen
+            -String invitado
+            -int numeroEpisodio
+            +reproducirContenido() String
+            +getTipo() String
+        }
+
+        class Audiolibro {
+            -String narrador
+            -String sinopsis
+            -int cantCapitulos
+            +reproducirContenido() String
+            +getTipo() String
+        }
+
+        class Album {
+            -int id
+            -String nombre
+            -LocalDate fechaLanzamiento
+            -List~Cancion~ canciones
+            +agregarCancion(Cancion c) void
+            +getCantidadCanciones() int
+            +getDuracionTotal() int
+        }
+
+        class Podcast {
+            -int id
+            -String nombre
+            -String descripcion
+            -List~EpisodioPodcast~ episodios
+            +agregarEpisodio(EpisodioPodcast e) void
+            +getCantEpisodios() int
+        }
+
+        class Playlist {
+            -int id
+            -String nombre
+            -UsuarioConsumidor creador
+            -List~Contenido~ contenidos
+            +agregarContenido(Contenido c) void
+            +eliminarContenido(Contenido c) void
+            +getDuracionTotal() int
+        }
+
+        class Biblioteca {
+            -List~Playlist~ playlistsGenerales
+            -Playlist playlistMeGusta
+            +crearPlaylist(String nombre, UsuarioConsumidor creador) Playlist
+            +eliminarPlaylist(Playlist p) boolean
+            +agregarAPlaylist(Playlist p, Contenido c) void
+            +marcarMeGusta(Contenido c) void
+            +getPlaylist(String nombre) Playlist
+        }
+
+        class Plan {
+            <<abstract>>
+            -String nombre
+            -double precioMensual
+            +puedeDescargar()* boolean
+            +tienePublicidad()* boolean
+        }
+
+        class PlanGratuito {
+            +puedeDescargar() boolean
+            +tienePublicidad() boolean
+        }
+
+        class PlanPago {
+            -String tipo
+            -LocalDateTime fechaInicio
+            -LocalDateTime fechaVencimiento
+            +puedeDescargar() boolean
+            +tienePublicidad() boolean
+        }
+
+        class Reproduccion {
+            -LocalDateTime fechaReproduccion
+            -Contenido contenidoAsociado
+            +getFechaHora() LocalDateTime
+            +getContenido() Contenido
+        }
+
+        class Catalogo {
+            -List~Contenido~ contenidos
+            +publicarContenido(Contenido c) void
+            +getContenido(String nombre) Contenido
+            +getContenidoMasReproducido() Contenido
+            +getContenidosArtista(String creador) List~Contenido~
+            +filtrarPorGenero(Genero genero) List~Contenido~
+            +buscarContenido(String criterio) List~Contenido~
+        }
+
+        class Genero {
+            <<enumeration>>
+            ROCK
+            POP
+            TRAP
+            HIP_HOP
+            CLASICOS
+            HISTORIA
+            CIENCIA
+            ENTRETENIMIENTO
+            TERROR
+            POLICIAL
+            POETICO
+            -String nombre
+            +toString() String
+        }
+
+        class Exception
+        class RegistroUsuarioInvalidoException
+        class BusquedaContenidoInvalidaException
+
+    %% Relaciones de Herencia
+    UsuarioConsumidor <|-- UsuarioCreador 
+    Contenido <|-- Cancion 
+    Contenido <|-- EpisodioPodcast 
+    Contenido <|-- Audiolibro 
+    Plan <|-- PlanGratuito 
+    Plan <|-- PlanPago
+    Exception <|-- RegistroUsuarioInvalidoException
+    Exception <|-- BusquedaContenidoInvalidaException
+
+    %% Relaciones Estructurales
+    UsuarioConsumidor "1" *-- "1" Biblioteca
+    Biblioteca "1" *-- "*" Playlist
+    UsuarioConsumidor "*" --> "1" Plan
+    UsuarioConsumidor "1" o-- "*" Reproduccion
+    UsuarioCreador "1" o-- "*" Contenido
+
+    Playlist "*" --> "1" UsuarioConsumidor : creador
+    Playlist "*" --> "*" Contenido
+    Catalogo "1" o-- "*" Contenido
+    Album "1" o-- "*" Cancion 
+    Podcast "1" o-- "*" EpisodioPodcast 
+    Contenido "*" --> "1" UsuarioCreador : creador
+    Contenido "*" --> "1" Genero 
+    Reproduccion "*" --> "1" Contenido 
+    
